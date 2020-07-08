@@ -1,8 +1,4 @@
-# Bem-vindos
-
-Este repositório foi desenvolvido com intuito de ter a colaboração de diversas pessoas que se identificam com a nossa causa.
-
-## Como ajudar?
+# Como ajudar?
 
 Basta fazer um fork do repositório e inserir as empresas que deseja, com o seguinte formato:
 
