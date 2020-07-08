@@ -1,6 +1,4 @@
-# Como ajudar?
-
-Basta fazer um fork do repositório e inserir as empresas que deseja, com o seguinte formato:
+## Para ajudar basta fazer um *fork* no repositório e inserir as empresas que deseja, com o seguinte formato:
 
 1. 🚫 + Nome da Empresa (status)
 2. Imagem da empresa;
